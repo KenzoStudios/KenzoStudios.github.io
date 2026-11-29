@@ -25,6 +25,37 @@ const SECTIONS = [
 
 const PROJECTS = [
   {
+    id: "revolut-commerce-network", section: "presentations",
+    title: "Revolut Commerce Network", subtitle: "From super-app to financial operating system",
+    summary: "A 48-slide strategy deck on how Revolut could turn 80 million consumers and 0.8 million businesses into one closed-loop commerce network by 2031, built from a 21-page strategic report.",
+    body: "Revolut has won the race for customers but not yet the relationship. This deck makes the case for the Revolut Commerce Network, 2027-2031: swapping an advantage rivals can copy (product breadth) for one they cannot easily copy (network effects), so that every Revolut business is paid by, pays and employs Revolut consumers on Revolut's own ledger. It runs from diagnosis (growth, peers, valuation, capabilities) through six strategic options scored against the same criteria, to a five-part recommendation with a flywheel, a base case adding about £1.57bn of annual revenue by 2031, a £1.5bn programme that breaks even around 2029, a risk register, a pre-mortem and a sequenced implementation plan. The deck is built from the strategic report, which is available below as a PDF.",
+    tags: ["Deck", "Strategy", "Fintech", "HTML"],
+    cover: "presentations/revolut-commerce-network/shots/title.webp",
+    shots: [
+      { src: "presentations/revolut-commerce-network/shots/title.webp", alt: "Title slide: From super-app to financial operating system, with 2025 revenue, profit, customers and valuation", cap: "From super-app to financial operating system." },
+      { src: "presentations/revolut-commerce-network/shots/revenue.webp", alt: "Slide: revenue compounded 63% a year to £4.5bn while net margin rose from 4% to 29%", cap: "Revenue grew 63% a year to £4.5bn." },
+      { src: "presentations/revolut-commerce-network/shots/peers.webp", alt: "Slide comparing Revolut with peers on revenue per customer and loans as a share of balances", cap: "Most profitable against peers, but the least earned per customer." },
+      { src: "presentations/revolut-commerce-network/shots/valuation.webp", alt: "Slide: Revolut is priced like a platform but still earns like a bank", cap: "Priced like a platform, earning like a bank." },
+      { src: "presentations/revolut-commerce-network/shots/thesis.webp", alt: "Statement slide: every Revolut business should be paid by, pay, and employ Revolut consumers on Revolut's own ledger", cap: "The recommendation in one sentence." },
+      { src: "presentations/revolut-commerce-network/shots/flywheel.webp", alt: "Slide showing a six-step flywheel with payroll closing the circle between the two sides", cap: "The flywheel: six reinforcing steps." },
+      { src: "presentations/revolut-commerce-network/shots/base-case.webp", alt: "Slide: in the base case the network adds £1.57bn of annual revenue by 2031", cap: "The base case: +£1.57bn of annual revenue by 2031." },
+      { src: "presentations/revolut-commerce-network/shots/programme.webp", alt: "Slide: a £1.5bn programme breaks even annually around 2029", cap: "A £1.5bn programme that breaks even around 2029." },
+      { src: "presentations/revolut-commerce-network/shots/sequencing.webp", alt: "Slide: the sequencing is the strategy, trust first, then density, then credit, then agents", cap: "Sequencing: trust, density, credit, then agents." }
+    ],
+    facts: [
+      ["Question", "How could Revolut convert its consumer scale into a durable, network-based advantage in business and commerce banking by 2031?"],
+      ["Recommendation", "The Revolut Commerce Network: a five-part, closed-loop network across consumers and businesses"],
+      ["Covers", "Performance, peers, valuation, capabilities, megatrends, six options, the flywheel, financials, risks, pre-mortem and implementation"],
+      ["Format", "48 slides in one self-contained page that runs in the browser"],
+      ["Source", "A 21-page strategic report dated 27 November 2026, included as a PDF"]
+    ],
+    actions: [
+      { label: "Open the deck", note: "48 slides. Use the arrow keys, scroll or swipe to move through it.", href: "presentations/revolut-commerce-network/", primary: true },
+      { label: "Read the strategic report", note: "The 21-page report the deck is built from, as a PDF.", href: "presentations/revolut-commerce-network/revolut-strategic-report.pdf" }
+    ],
+    controls: [[["→","Space"],"Next slide"],[["←"],"Previous slide"]]
+  },
+  {
     id: "website-presentation-hero", section: "skills",
     title: "Website Presentation Hero", subtitle: "Websites that look designed, not generated",
     summary: "A Claude skill that takes a brief to an art-directed website or web presentation, then checks it in a real browser. Watch the deck to see how it works, then download it.",
