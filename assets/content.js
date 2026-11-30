@@ -27,9 +27,9 @@ const PROJECTS = [
   {
     id: "audemars-piguet-lbo", section: "presentations",
     title: "Audemars Piguet LBO", subtitle: "Audemars Piguet leveraged buyout",
-    summary: "A hypothetical investment committee deck, written as IE University coursework, for a controlling stake in Audemars Piguet with the founding families rolling over 30%.",
-    body: "This is IE University coursework: a hypothetical transaction, not a real offer, and not connected to or endorsed by Audemars Piguet. Project Octagon asks an investment committee to approve a non-binding offer for a controlling stake in Le Brassus' independent manufacture. It values the house at CHF 16.4bn (17.0x FY2026E EBITDA), funds it with CHF 5.8bn of debt and a CHF 7.9bn sponsor cheque, and leaves 30% of the equity with the founding families. The deck walks through the brand, ownership, collections, financials, valuation, returns, sensitivities and risks, and ends with the ask.",
-    tags: ["Deck", "Private equity", "Coursework", "HTML"],
+    summary: "An independent project: a hypothetical investment committee deck for a controlling stake in Audemars Piguet, with the founding families rolling over 30%.",
+    body: "This is an independent project: a hypothetical transaction, not a real offer, and not connected to or endorsed by Audemars Piguet. Project Octagon asks an investment committee to approve a non-binding offer for a controlling stake in Le Brassus' independent manufacture. It values the house at CHF 16.4bn (17.0x FY2026E EBITDA), funds it with CHF 5.8bn of debt and a CHF 7.9bn sponsor cheque, and leaves 30% of the equity with the founding families. The deck walks through the brand, ownership, collections, financials, valuation, returns, sensitivities and risks, and ends with the ask.",
+    tags: ["Deck", "Private equity", "Independent project", "HTML"],
     cover: "presentations/audemars-piguet-lbo/shots/title.webp", coverFit: "contain", coverBg: "#000000",
     shots: [
       { src: "presentations/audemars-piguet-lbo/shots/title.webp",       alt: "Title slide: Project Octagon, a proposed acquisition of Audemars Piguet, over a close-up of a watch dial", cap: "Project Octagon: a proposed acquisition." },
@@ -41,7 +41,7 @@ const PROJECTS = [
       { src: "presentations/audemars-piguet-lbo/shots/the-ask.webp",     alt: "The ask of the Investment Committee", cap: "The ask of the Investment Committee." }
     ],
     facts: [
-      ["Context", "IE University coursework. A hypothetical deal, not a real offer"],
+      ["Context", "Independent project. A hypothetical deal, not a real offer"],
       ["Deal", "Controlling stake with a 30% founding-family rollover"],
       ["Price", "CHF 16.4bn enterprise value, 17.0x FY2026E EBITDA"],
       ["Returns", "14.8% IRR base case, 17.5% IRR and 2.24x MOIC with the sponsor plan"],
