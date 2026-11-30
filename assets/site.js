@@ -77,8 +77,8 @@
   }
 
   if (!PAGE) {
-    /* Home bento: Agents big, Games tall, Skills as a cobalt list, Websites wide */
-    const HOME_SIZE = { agents: "w2 h2 xl", applications: "", games: "h2", presentations: "", skills: "w2 ink", websites: "w2" };
+    /* Home bento: Presentations big, Skills as a tall cobalt list, Websites and Games wide along the bottom */
+    const HOME_SIZE = { presentations: "w2 h2 xl", applications: "", skills: "h2 ink", agents: "", websites: "w2", games: "w2" };
     $("#home-bento").innerHTML = SECTIONS.map((s, i) => {
       const items = bySec(s.id), size = HOME_SIZE[s.id] || "";
       const delay = `style="animation-delay:${(i * 0.06).toFixed(2)}s"`;
@@ -101,7 +101,7 @@
   } else {
     const s = SECTIONS.find(x => x.id === PAGE);
     const n = bySec(s.id).length;
-    document.title = `${s.name} | Kenzo Studios`;
+    document.title = `${s.name} | Oscar McKenna Brown`;
     $("#page").innerHTML = `
       <section class="hero page-head" aria-labelledby="page-title">
         <h1 id="page-title"><span><em>${s.name}<b>.</b></em></span></h1>
